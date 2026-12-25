@@ -1,9 +1,6 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="Images/banner-dark.png">
-  <img src="Images/banner-light.png" alt="Yacine Belalia, Founder &amp; CEO of SCADALGERIA. Building cloud-native software for industrial supervision." width="100%">
-</picture>
+<img src="Images/banner-light.png" alt="Yacine Belalia, Founder &amp; CEO of SCADALGERIA. Building cloud-native software for industrial supervision." width="100%">
 
 **[Website](https://scadalgeria.com)** · **[LinkedIn](https://linkedin.com/in/yacine-belalia)** · **[SCADALGERIA on GitHub](https://github.com/SCADALGERIA)**
 
