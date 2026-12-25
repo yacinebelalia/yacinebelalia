@@ -28,8 +28,8 @@ platform designed to connect industrial systems and bring live telemetry,
 alarms, operational history, HMI supervision, and supervisory actions into
 one browser-based workspace.
 
-The platform is live, and every update is written up in plain language in the
-[public changelog](https://github.com/SCADALGERIA/Changelog).
+The platform is live. See what is new in the
+[changelog](https://github.com/SCADALGERIA/Changelog).
 
 → [Explore SCADALGERIA](https://scadalgeria.com)
 
@@ -76,6 +76,7 @@ Université Saad Dahlab de Blida 1.
 
 | Certification | Issued by | Date |
 |---|---|---|
+| [Microsoft Certified: Azure Fundamentals](https://learn.microsoft.com/en-us/users/yacine-belalia/credentials/a3ac19a4bb100adc) | Microsoft | April 2025 |
 | [Relational Database](https://freecodecamp.org/certification/YacineBelalia/relational-database-v8) | freeCodeCamp | October 2024 |
 | [Foundational C# with Microsoft](https://freecodecamp.org/certification/YacineBelalia/foundational-c-sharp-with-microsoft) | freeCodeCamp & Microsoft | September 2023 |
 | [CLA: C Certified Associate Programmer](Certifications/c-certified-associate-programmer.png) | C++ Institute | September 2022 |
