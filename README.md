@@ -2,14 +2,14 @@
 
 <img src="Images/banner-light.png" alt="Yacine Belalia, Founder &amp; CEO of SCADALGERIA. Building cloud-native software for industrial supervision." width="100%">
 
-**[Website](https://scadalgeria.com)** · **[LinkedIn](https://linkedin.com/in/yacine-belalia)** · **[SCADALGERIA on GitHub](https://github.com/SCADALGERIA)**
+**[Website](https://scadalgeria.com)** · **[Open the app](https://app.scadalgeria.com)** · **[LinkedIn](https://linkedin.com/in/yacine-belalia)** · **[SCADALGERIA on GitHub](https://github.com/SCADALGERIA)**
 
 </div>
 
 ## About
 
 I'm the Founder & CEO of **SCADALGERIA**, a cloud-native platform for
-industrial supervision, built in Algeria and now live.
+industrial supervision, built in Algeria.
 
 I founded SCADALGERIA to bring industrial supervision to the cloud. I set the
 company's vision and strategy, and lead its product, technology and
@@ -98,6 +98,7 @@ Published author name: **Yassine Bellalia**
 ## Connect
 
 - 🌐 [scadalgeria.com](https://scadalgeria.com)
+- 🖥️ [app.scadalgeria.com](https://app.scadalgeria.com)
 - 💼 [LinkedIn](https://linkedin.com/in/yacine-belalia)
 - 🏢 [SCADALGERIA on LinkedIn](https://linkedin.com/company/scadalgeria)
 - 🐙 [SCADALGERIA on GitHub](https://github.com/SCADALGERIA)
