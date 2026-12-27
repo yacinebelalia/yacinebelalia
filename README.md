@@ -8,30 +8,27 @@
 
 ## About
 
-I'm a software engineer and technical founder focused on the intersection of
-industrial systems and modern cloud infrastructure.
+I'm the Founder & CEO of **SCADALGERIA**, a cloud-native platform for
+industrial supervision, built in Algeria and now live.
 
-I founded **SCADALGERIA**, where I lead the product and technical development
-of a cloud-native SCADA and Industrial IoT platform for real-time industrial
-supervision.
+I founded SCADALGERIA to bring industrial supervision to the cloud. I set the
+company's vision and strategy, and lead its product, technology and
+operations, from the first architecture decisions to the platform running in
+production today.
 
-My work spans software architecture, .NET backend engineering, distributed
-systems, real-time data, edge-to-cloud communication, cloud infrastructure,
-DevOps, security, observability, and platform reliability.
+My expertise spans industrial systems, real-time data, cloud infrastructure,
+security and platform reliability.
 
 ---
 
 ## What I'm Building
 
-**[SCADALGERIA](https://scadalgeria.com)** is a cloud-native SCADA and IIoT
-platform designed to connect industrial systems and bring live telemetry,
-alarms, operational history, HMI supervision, and supervisory actions into
-one browser-based workspace.
+**[SCADALGERIA](https://scadalgeria.com)** is a cloud SCADA and Industrial IoT
+platform for real-time supervision and control: live HMI screens, alarms,
+historical trends, reports and supervisory control in one browser-based
+workspace.
 
-The platform is live. See what is new in the
-[changelog](https://github.com/SCADALGERIA/Changelog).
-
-→ [Explore SCADALGERIA](https://scadalgeria.com)
+[Website](https://scadalgeria.com) · [Open the app](https://app.scadalgeria.com) · [Documentation](https://docs.scadalgeria.com) · [What's new](https://github.com/SCADALGERIA/Changelog)
 
 ### Public repositories
 
@@ -43,7 +40,7 @@ The platform is live. See what is new in the
 
 ---
 
-## Engineering Focus
+## Expertise
 
 - .NET & backend engineering
 - Distributed systems & microservices
@@ -60,9 +57,9 @@ The platform is live. See what is new in the
 
 ## Background
 
-Before founding SCADALGERIA, I worked as a **SCADA Software Engineer (.NET)**
-at DEO ELECTRONIQUE, contributing to the development and modernization of
-industrial SCADA software from legacy .NET systems toward a modern architecture.
+Before founding SCADALGERIA, I helped develop and modernize industrial SCADA
+software at **DEO ELECTRONIQUE**, including systems that remain in operational
+use today.
 
 I also conducted R&D in autonomous mobile robotics and motion planning at the
 **Centre de Développement des Technologies Avancées (CDTA)**.
